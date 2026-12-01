@@ -256,6 +256,8 @@ Each entry's value is its severity, so `lookup="address_match_key_value" check_v
 - Wazuh versions before 4.8 send no Solved events for vulnerabilities, so patched packages can still show as active. Use the Last seen column to spot them.
 - Relays that write other devices' syslog to a file read by an agent are attributed to that agent.
 
-## Licence notes
+## Licence
+
+Released under the [MIT License](LICENSE).
 
 The page embeds [fflate](https://github.com/101arrowz/fflate) 0.8.2 (MIT) as a fallback gzip decoder.
