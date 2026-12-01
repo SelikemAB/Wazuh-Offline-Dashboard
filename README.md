@@ -6,6 +6,18 @@ A single-file HTML dashboard (`auth-dashboard.html`) for investigating Wazuh log
 - Only your detection settings are saved, in the browser's local storage.
 - There is nothing to install and no server is needed. Double-click `auth-dashboard.html`.
 
+## Screenshots
+
+Both screenshots use the built-in sample data (**Load sample data**), not real logs.
+
+**Authentication tab**
+
+![Authentication tab showing login attempts, flagged IPs, attempts over time and failures by host](screenshots/authentication.png)
+
+**Vulnerability detections tab**
+
+![Vulnerability detections tab showing severity counts, detections over time and active findings by host](screenshots/vulnerabilities.png)
+
 ## What it does
 
 The dashboard reads two kinds of events and ignores everything else.
